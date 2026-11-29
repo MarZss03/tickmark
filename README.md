@@ -13,6 +13,8 @@ Tickmark Hybrid uses **Firebase AI Logic hybrid inference as a privacy boundary*
 - **Explain it to the customer** in English, French or Chinese, drafted on the device from the redacted brief.
 - **Every call is on the record.** The Data boundary page shows the live policy and each AI call: where Firebase AI Logic says it ran (`inferenceSource`) and exactly what left the device.
 
+**Demo video (2:53):** https://youtu.be/HUd2xIdML8U
+
 **Try it:** https://tickmark-martinzhang.vercel.app (home page: "Private AI, on this device"). Pages: [workbench case](https://tickmark-martinzhang.vercel.app/#case/MS-0011), [team inbox](https://tickmark-martinzhang.vercel.app/inbox.html), [Data boundary](https://tickmark-martinzhang.vercel.app/boundary.html), [Reading accuracy](https://tickmark-martinzhang.vercel.app/eval.html), [System check](https://tickmark-martinzhang.vercel.app/hybrid-check.html).
 
 ## Measured
